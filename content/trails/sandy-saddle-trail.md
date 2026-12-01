@@ -8,23 +8,15 @@ It can be combined with Barnhardt to do a challenging 15 mile dayhike or any num
 
 ## Sandy Saddle Trail {#06}
 
-### 2026-11-29 brush
-Spent most of the day on cleanup between "first camp" and the creek.
-Pulled leftover stumps, cut back leaning manzanita, and dug out bunchgrass.
+### 2026-11-28 water
+Creeks have slowed down since last month, still plenty of trickling water to pull from
 
 ### 2026-11-28 brush
-Pushed another 260 feet into the thick manzanita past the creek crossing.
-The trail is now cleared without gaps for about 0.83 miles from the Barnhardt junction.
-
-### 2026-11-06 route-finding
-Built big cairns at the creek crossing just past Castersen Seep.
+Pushed another 250+ feet into the thick manzanita past the creek crossing.
+Also spent some time cleaning up past sections, leftover stumps and bunchgrass.
 
 ### 2026-11-05 brush
 Crossed the creek past Castersen Seep and cleared up the far bank to the start of a thick stretch of manzanita.
-The trail is now cleared without gaps for about three quarters of a mile from the Barnhardt junction.
-
-### 2026-11-05 deadfall
-Deadfall lying on top of the manzanita in the thick stretch took forever to clear.
 
 ### 2026-10-25 water
 Creeks are gushing clear, cool water
