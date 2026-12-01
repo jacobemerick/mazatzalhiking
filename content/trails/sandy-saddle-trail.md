@@ -8,6 +8,16 @@ It can be combined with Barnhardt to do a challenging 15 mile dayhike or any num
 
 ## Sandy Saddle Trail {#06}
 
+### 2026-11-28 water
+Creeks have slowed down since last month, still plenty of trickling water to pull from
+
+### 2026-11-28 brush
+Pushed another 250+ feet into the thick manzanita past the creek crossing.
+Also spent some time cleaning up past sections, leftover stumps and bunchgrass.
+
+### 2026-11-05 brush
+Crossed the creek past Castersen Seep and cleared up the far bank to the start of a thick stretch of manzanita.
+
 ### 2026-10-25 water
 Creeks are gushing clear, cool water
 
